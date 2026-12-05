@@ -1,13 +1,15 @@
 # InkReader Books
 
-Private EPUB library for InkReader Pro 0.7 and later. The app’s **Download books** menu reads `catalog.json` from this repository. Downloaded books remain available offline. Local import still works.
+This is the public shelf for InkReader Pro 0.8. Open **Download books** and tap **Refresh** to see the latest catalog. There is no login or token. Downloaded books remain available offline, and regular file import is unchanged.
 
-## Connect InkReader
+The shelf currently contains **Second Clock v3** only.
 
-1. [Create a fine-grained GitHub token](https://github.com/settings/personal-access-tokens/new?name=InkReader&contents=read). Select only this repository, grant **Contents: Read-only**, and set an expiration.
-2. In InkReader, select **Download books → Connect / manage GitHub**. Paste the token there, not in chat or a commit.
-3. Tap **Download** next to a book. **Refresh** checks for updates.
+## Preparing an edition
 
-## Publishing
+Use Python 3 with the following script. It converts TXT or HTML to EPUB, preserves an existing EPUB byte-for-byte, and updates the catalog for InkReader.
 
-Keep one stable `books/<slug>.epub` per title. Update the EPUB and its catalog entry in the same commit. Set the entry’s SHA-256 to the exact file bytes. Keep drafts, notes and credentials out of this repository.
+```sh
+python tools/prepare_book.py /path/to/Second-Clock.txt --title "Second Clock (v3)" --slug second-clock
+```
+
+For a new edition, reuse the slug `second-clock` and change the display title to the new version. Commit the EPUB and catalog together. Keep source manuscripts outside the repo; only the EPUB belongs on the shelf. The script does not upload or run on a timer. Older commits may still contain books removed from the current shelf.

@@ -2,70 +2,10 @@
   "version": 1,
   "books": [
     {
-      "title": "Best Mare for the Job",
-      "path": "books/best-mare-for-the-job.epub",
-      "sha256": "223fff7b0aff6c05833f570d8dc67ad64ed020b4174262ae5a1402df68bf478c",
-      "size": 49662
-    },
-    {
-      "title": "Please Stop Touching That",
-      "path": "books/please-stop-touching-that.epub",
-      "sha256": "1a5d426c2442576890a90a2b4d7566ffebebbdd1b723117201c6c4658cb3bd06",
-      "size": 112539
-    },
-    {
-      "title": "Ponyville’s Least Romantic Weekend",
-      "path": "books/ponyvilles-least-romantic-weekend.epub",
-      "sha256": "19297ca4ffc75770c66773809a2c6cd9d4fa6a603438a823ac6fb7d48bb50586",
-      "size": 135456
-    },
-    {
-      "title": "Return to Sender",
-      "path": "books/return-to-sender.epub",
-      "sha256": "707f725870d3f2e739d35f9222f7c9c6c337506631662c9acf52732e29e2e13a",
-      "size": 132864
-    },
-    {
       "title": "Second Clock (v3)",
       "path": "books/second-clock.epub",
       "sha256": "370069416adb1b6d174aba75ab31d998e498b2d5cf02145569dd90dd642d29e7",
       "size": 103258
-    },
-    {
-      "title": "Smoke and Mirrors (Dialogue revision)",
-      "path": "books/smoke-and-mirrors.epub",
-      "sha256": "3e739a6c1abc3854f90d94a5db21501485853191b3cb4b5393c6aee5a9162b0f",
-      "size": 186546
-    },
-    {
-      "title": "The Queens of Second Bell (Revised)",
-      "path": "books/the-queens-of-second-bell.epub",
-      "sha256": "f1c821da460c99fd746ab08034e661e80fa9946d99ab8129cf2c8f90ccc59f29",
-      "size": 124611
-    },
-    {
-      "title": "The Space Beside the Hearth — Chapter One",
-      "path": "books/the-space-beside-the-hearth.epub",
-      "sha256": "94a2b81ca63c22b7834272863d253f6fd78ca9087e1086fd2570a2a4ac2cae5f",
-      "size": 13079
-    },
-    {
-      "title": "The Wall Is Not Soundproof",
-      "path": "books/the-wall-is-not-soundproof.epub",
-      "sha256": "6336cc9e08c18ef8b8b69347ef9fd6e798182fa6c9af024bbe2ed8e7a9197f80",
-      "size": 114390
-    },
-    {
-      "title": "Three Perfectly Happy Couples",
-      "path": "books/three-perfectly-happy-couples.epub",
-      "sha256": "8c87d9627c3b5d9a262189d0d5d99b47f0724c9a7cbc784c4f61abd4be0dc48c",
-      "size": 43636
-    },
-    {
-      "title": "Your Teammate Is a Princess — Chapters 1–6",
-      "path": "books/your-teammate-is-a-princess.epub",
-      "sha256": "6981680e4d216059361c100b33f8d0be5c5f218b5886e23e84a79c52cf4c92b3",
-      "size": 75626
     }
   ]
 }
