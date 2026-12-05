@@ -8,10 +8,10 @@
       "size": 5432
     },
     {
-      "title": "Second Clock (v4)",
+      "title": "Second Clock (Final)",
       "path": "books/second-clock.epub",
-      "sha256": "aa3c7d91411a4c4e6e48f892fb1a62747d0e86f79d044ab5ba2de25f567f7fcc",
-      "size": 106609
+      "sha256": "26847beaa60ed4b18906928ac2b5ef7f05b8d186d8d9fdc2cca5d47283770eb0",
+      "size": 106221
     }
   ]
 }
