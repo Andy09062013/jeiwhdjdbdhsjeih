@@ -2,6 +2,12 @@
   "version": 1,
   "books": [
     {
+      "title": "Hold Still for Once (Review Copy)",
+      "path": "books/hold-still-for-once.epub",
+      "sha256": "ad9dda61e85b13a69cf03d1a981f55091d40d1459f7e8b87656d9e339eb59330",
+      "size": 5432
+    },
+    {
       "title": "Second Clock (v3)",
       "path": "books/second-clock.epub",
       "sha256": "370069416adb1b6d174aba75ab31d998e498b2d5cf02145569dd90dd642d29e7",
