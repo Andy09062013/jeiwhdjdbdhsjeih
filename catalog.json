@@ -12,6 +12,12 @@
       "path": "books/second-clock.epub",
       "sha256": "26847beaa60ed4b18906928ac2b5ef7f05b8d186d8d9fdc2cca5d47283770eb0",
       "size": 106221
+    },
+    {
+      "title": "West Gate (For review)",
+      "path": "books/west-gate.epub",
+      "sha256": "1a3c4ee7c39fdfa7c7dbda759559259232fd6f461bb688a6674c4c6ac65e2954",
+      "size": 6379
     }
   ]
 }
