@@ -8,6 +8,12 @@
       "size": 5432
     },
     {
+      "title": "Second Chance, No Discounts (Ch 1 For review)",
+      "path": "books/second-chance-no-discounts.epub",
+      "sha256": "a85f9a5ddae5980b4aa31e7afb586d489eaf490299f24508d12eb25e66727f58",
+      "size": 15775
+    },
+    {
       "title": "Second Clock (Final)",
       "path": "books/second-clock.epub",
       "sha256": "26847beaa60ed4b18906928ac2b5ef7f05b8d186d8d9fdc2cca5d47283770eb0",
