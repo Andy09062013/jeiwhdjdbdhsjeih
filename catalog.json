@@ -8,6 +8,12 @@
       "size": 5432
     },
     {
+      "title": "Ponyville Says So (Chapters 1–4)",
+      "path": "books/ponyville-says-so.epub",
+      "sha256": "b9f9a1d136757526e95f29ccf8e1961165c1376ebd074061c570c45525c7976a",
+      "size": 32210
+    },
+    {
       "title": "Second Chance, No Discounts (Final)",
       "path": "books/second-chance-no-discounts.epub",
       "sha256": "e239b6855b922c4269ba67237ae552693fbc9e7f5f779436d63223bb650f17d2",
