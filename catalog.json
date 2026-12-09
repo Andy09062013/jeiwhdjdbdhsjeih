@@ -26,6 +26,12 @@
       "size": 106221
     },
     {
+      "title": "The Night Route (Chapter 1 Test)",
+      "path": "books/the-night-route.epub",
+      "sha256": "ecf85337ee7b8973249879513d24ec7a83180c3dc1d5649bf25e9aeff6e01341",
+      "size": 9008
+    },
+    {
       "title": "West Gate (For review)",
       "path": "books/west-gate.epub",
       "sha256": "9c842ff1d1c1fd4c12be46bbae09671521a4ed66560a9e04a65354df519f527e",
