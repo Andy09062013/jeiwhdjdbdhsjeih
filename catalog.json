@@ -2,10 +2,10 @@
   "version": 1,
   "books": [
     {
-      "title": "A Place Below (Chapter 1)",
+      "title": "A Place Below (Chapters 1–2)",
       "path": "books/a-place-below.epub",
-      "sha256": "787552e2cdee86ef493f2e4ee69c75e1d077f4295950b21a4b5ed52226d9a8bc",
-      "size": 13961
+      "sha256": "d6dc0f70408218ed94fa9966e8441b1b187490607c41da2351f5015505a9c882",
+      "size": 22304
     },
     {
       "title": "Half a Table (Chapter 1 Test)",
