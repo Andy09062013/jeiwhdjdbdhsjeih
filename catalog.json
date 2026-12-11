@@ -2,16 +2,10 @@
   "version": 1,
   "books": [
     {
-      "title": "A Place Below (Chapters 1–2)",
-      "path": "books/a-place-below.epub",
-      "sha256": "c67e536468d728c87c6062278c8bd183ad4dbc4049a47f1c56ff44d34818fdca",
-      "size": 22374
-    },
-    {
-      "title": "Half a Table (Chapter 1 Test)",
+      "title": "Half a Table (Ch 1 Loud Comparison)",
       "path": "books/half-a-table.epub",
-      "sha256": "c75ccea5cbe186c631df099d8c6810d4040fb3684a48a6d6044b1a4cfff538da",
-      "size": 11631
+      "sha256": "229aeb2944593263fb0aad12098c2b08f5e7b9eb7dfc1e1a3047c59fc170ddfd",
+      "size": 13111
     },
     {
       "title": "Hold Still for Once (Review Copy)",
