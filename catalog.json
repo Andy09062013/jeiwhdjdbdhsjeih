@@ -6,6 +6,12 @@
       "path": "books/my-best-friend-is-ruining-my-life.epub",
       "sha256": "8ca0fb1f139436dc828f12b2ca428e931b91d4069de49c1949f250f5255944dd",
       "size": 27917
+    },
+    {
+      "title": "Return Policy",
+      "path": "books/return-policy.epub",
+      "sha256": "e079dac2817e70bdfd71832adcb8d0c9f22e16ccad87b202193f0921cc6581d0",
+      "size": 38818
     }
   ]
 }
