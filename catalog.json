@@ -2,16 +2,10 @@
   "version": 1,
   "books": [
     {
-      "title": "Bad Return on Investment (Chapter 1)",
-      "path": "books/bad-return-on-investment.epub",
-      "sha256": "2ba75fa89841630f7c512494e74d0265e4d4a0d16743ed6e5a49852a591c6c0c",
-      "size": 10359
-    },
-    {
-      "title": "Take the Night Off (Chapter 1)",
-      "path": "books/take-the-night-off.epub",
-      "sha256": "31fe71df7a68df902c1cef95ad79e2952c44fc19ff98f08cd8312dae94cd66e0",
-      "size": 24095
+      "title": "My Best Friend Is Ruining My Life (Chapters 1–3)",
+      "path": "books/my-best-friend-is-ruining-my-life.epub",
+      "sha256": "eca634c5def2e9dbb71287175af78b22820cd8e0255de1b3b3482b8a9fc23918",
+      "size": 26274
     }
   ]
 }
