@@ -30,6 +30,12 @@
       "path": "books/stunt-double-re-edit.epub",
       "sha256": "6e221556a129d06b26306875bbaaf75c77cf3bd419a8dc632e21513711673e74",
       "size": 45119
+    },
+    {
+      "title": "Going Once",
+      "path": "books/going-once.epub",
+      "sha256": "b487388720f5e80e5de7605bf8bb3b7c0b0af89146684bd1281a90879e0aa08e",
+      "size": 44720
     }
   ]
 }
