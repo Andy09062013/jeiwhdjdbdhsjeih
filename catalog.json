@@ -18,6 +18,18 @@
       "path": "books/stunt-double.epub",
       "sha256": "7bf6ef18d35afffa3d47be0bbe27bc82ac8beb3c6f2db2e3700063e6b6905fcc",
       "size": 40741
+    },
+    {
+      "title": "Return Policy (Re-edit)",
+      "path": "books/return-policy-re-edit.epub",
+      "sha256": "dfa5c3d8df6da94cf90359133d7354b925f2b14f2c4980ed06037caf49ccdcd8",
+      "size": 43543
+    },
+    {
+      "title": "Stunt Double (Re-edit)",
+      "path": "books/stunt-double-re-edit.epub",
+      "sha256": "6e221556a129d06b26306875bbaaf75c77cf3bd419a8dc632e21513711673e74",
+      "size": 45119
     }
   ]
 }
