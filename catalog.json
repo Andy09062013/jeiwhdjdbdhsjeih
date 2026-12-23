@@ -12,6 +12,12 @@
       "path": "books/return-policy.epub",
       "sha256": "f0facf79333686bc96f49ca3d414a68baae23dad169e86e9e5939209b69ef904",
       "size": 38823
+    },
+    {
+      "title": "Stunt Double",
+      "path": "books/stunt-double.epub",
+      "sha256": "cfc330266a8e8176ea6e18b12c1d3df9824f886a11ac5359457d40aff0b549f1",
+      "size": 40136
     }
   ]
 }
