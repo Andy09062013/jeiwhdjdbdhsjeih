@@ -36,6 +36,12 @@
       "path": "books/going-once.epub",
       "sha256": "ed45ff15d2a44b964469a2d65378628a08eb3cf1fccd20c8759a2edb1c5b23b1",
       "size": 66395
+    },
+    {
+      "title": "Flashbang (Rewrite)",
+      "path": "books/flashbang-rewrite.epub",
+      "sha256": "ea34d4a4a26bae2b3b03dbb6bd3dd87cb849fcae6e95630d47da13f923f4413e",
+      "size": 106402
     }
   ]
 }
