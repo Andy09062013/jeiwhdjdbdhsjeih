@@ -24,6 +24,12 @@
       "path": "books/batteries-not-included.epub",
       "sha256": "0164d1df7625cbf5d037778c0075ad952e230e581f754e70556a99c13f1e9bd8",
       "size": 30212
+    },
+    {
+      "title": "Three-Legged",
+      "path": "books/three-legged.epub",
+      "sha256": "25a0cf4a3bb45ea217fadd2207301ea6cee08810092ffb73f50a538d9cc7500b",
+      "size": 59372
     }
   ]
 }
