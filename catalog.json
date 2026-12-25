@@ -2,18 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Stunt Double",
-      "path": "books/stunt-double.epub",
-      "sha256": "7bf6ef18d35afffa3d47be0bbe27bc82ac8beb3c6f2db2e3700063e6b6905fcc",
-      "size": 40741
-    },
-    {
-      "title": "Stunt Double (Re-edit)",
-      "path": "books/stunt-double-re-edit.epub",
-      "sha256": "6e221556a129d06b26306875bbaaf75c77cf3bd419a8dc632e21513711673e74",
-      "size": 45119
-    },
-    {
       "title": "Going Once",
       "path": "books/going-once.epub",
       "sha256": "ed45ff15d2a44b964469a2d65378628a08eb3cf1fccd20c8759a2edb1c5b23b1",
@@ -36,6 +24,12 @@
       "path": "books/not-speaking.epub",
       "sha256": "9e5e65c085633f0a90a71b027646a9e4b4229cf150eab96197abe255c730b300",
       "size": 82325
+    },
+    {
+      "title": "Lucky Dip",
+      "path": "books/lucky-dip.epub",
+      "sha256": "a2dcf8f97db3422cbcd440a712138cb2bf4f33b2114e0a21e56ffbc9cea7c137",
+      "size": 27576
     }
   ]
 }
