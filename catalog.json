@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "My Best Friend Is Ruining My Life (Chapters 1–3)",
-      "path": "books/my-best-friend-is-ruining-my-life.epub",
-      "sha256": "8ca0fb1f139436dc828f12b2ca428e931b91d4069de49c1949f250f5255944dd",
-      "size": 27917
-    },
-    {
       "title": "Return Policy",
       "path": "books/return-policy.epub",
       "sha256": "f0facf79333686bc96f49ca3d414a68baae23dad169e86e9e5939209b69ef904",
@@ -42,6 +36,12 @@
       "path": "books/flashbang-rewrite.epub",
       "sha256": "ea34d4a4a26bae2b3b03dbb6bd3dd87cb849fcae6e95630d47da13f923f4413e",
       "size": 106402
+    },
+    {
+      "title": "Tribute Act",
+      "path": "books/tribute-act.epub",
+      "sha256": "a521c20facb32a3aeb16f5631ec23d7cbd7a438d088c36df8999f022f7894630",
+      "size": 96491
     }
   ]
 }
