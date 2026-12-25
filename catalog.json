@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Going Once",
-      "path": "books/going-once.epub",
-      "sha256": "ed45ff15d2a44b964469a2d65378628a08eb3cf1fccd20c8759a2edb1c5b23b1",
-      "size": 66395
-    },
-    {
       "title": "Flashbang (Rewrite)",
       "path": "books/flashbang-rewrite.epub",
       "sha256": "ea34d4a4a26bae2b3b03dbb6bd3dd87cb849fcae6e95630d47da13f923f4413e",
@@ -30,6 +24,12 @@
       "path": "books/lucky-dip.epub",
       "sha256": "a2dcf8f97db3422cbcd440a712138cb2bf4f33b2114e0a21e56ffbc9cea7c137",
       "size": 27576
+    },
+    {
+      "title": "Batteries Not Included",
+      "path": "books/batteries-not-included.epub",
+      "sha256": "0164d1df7625cbf5d037778c0075ad952e230e581f754e70556a99c13f1e9bd8",
+      "size": 30212
     }
   ]
 }
