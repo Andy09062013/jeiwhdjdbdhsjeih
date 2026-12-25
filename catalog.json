@@ -2,22 +2,10 @@
   "version": 1,
   "books": [
     {
-      "title": "Return Policy",
-      "path": "books/return-policy.epub",
-      "sha256": "f0facf79333686bc96f49ca3d414a68baae23dad169e86e9e5939209b69ef904",
-      "size": 38823
-    },
-    {
       "title": "Stunt Double",
       "path": "books/stunt-double.epub",
       "sha256": "7bf6ef18d35afffa3d47be0bbe27bc82ac8beb3c6f2db2e3700063e6b6905fcc",
       "size": 40741
-    },
-    {
-      "title": "Return Policy (Re-edit)",
-      "path": "books/return-policy-re-edit.epub",
-      "sha256": "dfa5c3d8df6da94cf90359133d7354b925f2b14f2c4980ed06037caf49ccdcd8",
-      "size": 43543
     },
     {
       "title": "Stunt Double (Re-edit)",
@@ -42,6 +30,12 @@
       "path": "books/tribute-act.epub",
       "sha256": "09b88c477e4fb2558b4579c919375a071d13b3932c82455af4dc32d0e1334e48",
       "size": 96497
+    },
+    {
+      "title": "Not Speaking",
+      "path": "books/not-speaking.epub",
+      "sha256": "7880469cfbbd1c3a4af3dee03d6cfe5f5a8ef5a906e32a10e7ff5e57abdcae6f",
+      "size": 81475
     }
   ]
 }
