@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Flashbang (Rewrite)",
-      "path": "books/flashbang-rewrite.epub",
-      "sha256": "ea34d4a4a26bae2b3b03dbb6bd3dd87cb849fcae6e95630d47da13f923f4413e",
-      "size": 106402
-    },
-    {
       "title": "Tribute Act",
       "path": "books/tribute-act.epub",
       "sha256": "09b88c477e4fb2558b4579c919375a071d13b3932c82455af4dc32d0e1334e48",
@@ -30,6 +24,12 @@
       "path": "books/three-legged.epub",
       "sha256": "1079e43dea891a3c54455854efc05e1e5dfeef4fb3c2b2e5aae8852d3b38ff8c",
       "size": 61472
+    },
+    {
+      "title": "Diamond Tiara Does Not Live Here",
+      "path": "books/diamond-tiara-does-not-live-here.epub",
+      "sha256": "9e312370a00cb3aab4e00c135c6169d6f6de854b7fb214c03de7467b60b9cb8f",
+      "size": 25569
     }
   ]
 }
