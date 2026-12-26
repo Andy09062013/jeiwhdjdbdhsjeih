@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Tribute Act",
-      "path": "books/tribute-act.epub",
-      "sha256": "09b88c477e4fb2558b4579c919375a071d13b3932c82455af4dc32d0e1334e48",
-      "size": 96497
-    },
-    {
       "title": "Not Speaking",
       "path": "books/not-speaking.epub",
       "sha256": "9e5e65c085633f0a90a71b027646a9e4b4229cf150eab96197abe255c730b300",
@@ -30,6 +24,12 @@
       "path": "books/diamond-tiara-does-not-live-here.epub",
       "sha256": "c7b7e4e9c52ccf1e19024c5af62f0c9cd08e848ed582095773ea98bcba469016",
       "size": 35101
+    },
+    {
+      "title": "Cold Hooves",
+      "path": "books/cold-hooves.epub",
+      "sha256": "11159fc2f3745d4e6c73da2e949dd8fa38153afcd93a87dd029ed4ce4436c0ea",
+      "size": 68862
     }
   ]
 }
