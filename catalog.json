@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Not Speaking",
-      "path": "books/not-speaking.epub",
-      "sha256": "9e5e65c085633f0a90a71b027646a9e4b4229cf150eab96197abe255c730b300",
-      "size": 82325
-    },
-    {
       "title": "Batteries Not Included",
       "path": "books/batteries-not-included.epub",
       "sha256": "0164d1df7625cbf5d037778c0075ad952e230e581f754e70556a99c13f1e9bd8",
@@ -30,6 +24,12 @@
       "path": "books/cold-hooves.epub",
       "sha256": "178a0963108934f2408adb88309ef10f3cb4cc47a45c5cd6b8c6888d01c4799f",
       "size": 72482
+    },
+    {
+      "title": "Part of the Act",
+      "path": "books/part-of-the-act.epub",
+      "sha256": "6230cd7bdc02d0a9b77f67a35a5ee647c29c865e3c7621e9b10c05b7f529e8ff",
+      "size": 68821
     }
   ]
 }
