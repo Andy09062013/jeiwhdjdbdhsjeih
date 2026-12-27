@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Three-Legged",
-      "path": "books/three-legged.epub",
-      "sha256": "1079e43dea891a3c54455854efc05e1e5dfeef4fb3c2b2e5aae8852d3b38ff8c",
-      "size": 61472
-    },
-    {
       "title": "Diamond Tiara Does Not Live Here",
       "path": "books/diamond-tiara-does-not-live-here.epub",
       "sha256": "c7b7e4e9c52ccf1e19024c5af62f0c9cd08e848ed582095773ea98bcba469016",
@@ -30,6 +24,12 @@
       "path": "books/the-better-twilight.epub",
       "sha256": "290f34fdf86ade7407d8844071372315ba34bc758a3c07d8ef16de44058db264",
       "size": 8133
+    },
+    {
+      "title": "The Gift Shop",
+      "path": "books/the-gift-shop.epub",
+      "sha256": "d9d2457575fcaeec976cc0b23a98efaee0c0ac88755706ab5ae3cbc96aebb6a8",
+      "size": 11945
     }
   ]
 }
