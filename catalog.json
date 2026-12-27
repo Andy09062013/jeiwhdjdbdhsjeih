@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Batteries Not Included",
-      "path": "books/batteries-not-included.epub",
-      "sha256": "0164d1df7625cbf5d037778c0075ad952e230e581f754e70556a99c13f1e9bd8",
-      "size": 30212
-    },
-    {
       "title": "Three-Legged",
       "path": "books/three-legged.epub",
       "sha256": "1079e43dea891a3c54455854efc05e1e5dfeef4fb3c2b2e5aae8852d3b38ff8c",
@@ -30,6 +24,12 @@
       "path": "books/part-of-the-act.epub",
       "sha256": "dbc24b4e39599302ed750d15d4dd10cd4305471cf54a21b2b5233f51b098abb5",
       "size": 80170
+    },
+    {
+      "title": "The Better Twilight",
+      "path": "books/the-better-twilight.epub",
+      "sha256": "290f34fdf86ade7407d8844071372315ba34bc758a3c07d8ef16de44058db264",
+      "size": 8133
     }
   ]
 }
