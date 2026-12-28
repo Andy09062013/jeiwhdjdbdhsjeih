@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Diamond Tiara Does Not Live Here",
-      "path": "books/diamond-tiara-does-not-live-here.epub",
-      "sha256": "c7b7e4e9c52ccf1e19024c5af62f0c9cd08e848ed582095773ea98bcba469016",
-      "size": 35101
-    },
-    {
       "title": "Cold Hooves",
       "path": "books/cold-hooves.epub",
       "sha256": "178a0963108934f2408adb88309ef10f3cb4cc47a45c5cd6b8c6888d01c4799f",
@@ -30,6 +24,12 @@
       "path": "books/the-gift-shop.epub",
       "sha256": "a24412f0c0afe1f095dbe986816d1822c6c3f9db667a8c42105b4fc71ef111f5",
       "size": 82294
+    },
+    {
+      "title": "Red Flags",
+      "path": "books/red-flags.epub",
+      "sha256": "fde5e4cd7b4d146838357d6bbf3ab4ac0e849e64f421867b8e712f7c7b53b3f0",
+      "size": 10918
     }
   ]
 }
