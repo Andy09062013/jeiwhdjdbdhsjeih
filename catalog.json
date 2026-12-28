@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "Cold Hooves",
-      "path": "books/cold-hooves.epub",
-      "sha256": "178a0963108934f2408adb88309ef10f3cb4cc47a45c5cd6b8c6888d01c4799f",
-      "size": 72482
-    },
-    {
       "title": "Part of the Act",
       "path": "books/part-of-the-act.epub",
       "sha256": "dbc24b4e39599302ed750d15d4dd10cd4305471cf54a21b2b5233f51b098abb5",
@@ -30,6 +24,12 @@
       "path": "books/red-flags.epub",
       "sha256": "fde5e4cd7b4d146838357d6bbf3ab4ac0e849e64f421867b8e712f7c7b53b3f0",
       "size": 10918
+    },
+    {
+      "title": "The Castle Situation",
+      "path": "books/the-castle-situation.epub",
+      "sha256": "d09f882d17bd4f4422681f58ddec91609243e2fa12c893ed8e6e778c9e134e48",
+      "size": 10230
     }
   ]
 }
