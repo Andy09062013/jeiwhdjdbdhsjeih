@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "The Better Twilight",
-      "path": "books/the-better-twilight.epub",
-      "sha256": "290f34fdf86ade7407d8844071372315ba34bc758a3c07d8ef16de44058db264",
-      "size": 8133
-    },
-    {
       "title": "The Gift Shop",
       "path": "books/the-gift-shop.epub",
       "sha256": "a24412f0c0afe1f095dbe986816d1822c6c3f9db667a8c42105b4fc71ef111f5",
@@ -30,6 +24,12 @@
       "path": "books/pretty-stupid.epub",
       "sha256": "76292ff20e3b451e01280be52b7b54d40c8433327a24fae7225e8a7a04e33c36",
       "size": 9108
+    },
+    {
+      "title": "Vote Dale",
+      "path": "books/vote-dale.epub",
+      "sha256": "edcee10fdbd5e5d7b6f6d10ee0dc6b6a43e211eaabe93369012184b8719b92bf",
+      "size": 8523
     }
   ]
 }
