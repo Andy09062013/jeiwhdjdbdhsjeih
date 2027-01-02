@@ -2,12 +2,6 @@
   "version": 1,
   "books": [
     {
-      "title": "The Gift Shop",
-      "path": "books/the-gift-shop.epub",
-      "sha256": "a24412f0c0afe1f095dbe986816d1822c6c3f9db667a8c42105b4fc71ef111f5",
-      "size": 82294
-    },
-    {
       "title": "Red Flags",
       "path": "books/red-flags.epub",
       "sha256": "fde5e4cd7b4d146838357d6bbf3ab4ac0e849e64f421867b8e712f7c7b53b3f0",
@@ -30,6 +24,12 @@
       "path": "books/vote-dale.epub",
       "sha256": "20c2afe716f88122dc765b464f55b448566c8b289e2922753ace8309013bfe45",
       "size": 44458
+    },
+    {
+      "title": "We'll Fix It in Season Ten",
+      "path": "books/season-ten.epub",
+      "sha256": "c65ade646c8010196a941b79b5166a526b629ff186d0e11b84cca0e1924340b6",
+      "size": 43660
     }
   ]
 }
